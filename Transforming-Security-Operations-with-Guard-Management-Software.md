@@ -1,3 +1,4 @@
+![Guard Management Software](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpo0mSC8dajNEPuj6_nEAd1-3zs60jqQM8cWU0ZfGFWAgeE1wx-NKveL0&s=10)
 **Guardix**, a unified security operations platform, empowers security companies to better oversee their staff, on-foot teams, schedules, involve in security incidents, manage payroll, and communicate with their clients. It is a modern **[Guard Management Software](https://guardix.com/)**, that provides the essential security processes in a centralised console, enabling businesses to gain better visibility, accountability and operational efficiency. This will allow security firms to concentrate on providing reliable services and fostering client relationships instead of engaging in repetitive administrative tasks.
 
 ## Unify Your Security Team.
